@@ -158,4 +158,4 @@ function exportM(){if(!own)return;const code='window.CONFIG='+JSON.stringify(S)+
 async function newPw(){const v=$('np').value;if(v.length<4){toast('รหัสสั้นเกินไป');return}S.ph=await sha(v);save();exportM();toast('ตั้งรหัสแล้ว อย่าลืมส่งออกโค้ดใหม่')}
 (function(){try{if(sessionStorage.getItem('idk_own')==='1'){own=true;const d=localStorage.getItem('idk109cfg');S=clone(Object.assign({},def,d?JSON.parse(d):PUB))}else S=clone(PUB)}catch(e){S=clone(PUB)}
 ready=true;render();if(S.tracks.length&&!auto){auto=true;shuf();nextT()}})();
-</script></body></html>
+</script></body></html>window.CONFIG={"title":"I Don't Know 109","sub":"GANGSTER","accent":"#e10600","logo":"","roles":[{"n":"Owner","c":"#ffd700"},{"n":"Admin","c":"#e10600"},{"n":"Elite","c":"#ff6a00"},{"n":"Member","c":"#aaaaaa"}],"members":[{"name":"Owner","role":"Owner","av":""}],"tracks":[],"partners":[],"ph":"27c62b7c6edd9c2354f135acf1cbcf1f03bbe3060d5aedad03e8e501f31559b3"};
